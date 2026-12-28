@@ -65,7 +65,7 @@ I regularly update this repository with new certificates as I complete additiona
 
 ## ⭐ If you find this repository useful
 
-Please consider giving it a **star ⭐** to support my learning journey.
+Please consider giving it a **star ⭐** to support my learning journey
 
 ---
 
